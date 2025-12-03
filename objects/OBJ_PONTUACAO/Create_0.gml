@@ -1,0 +1,1 @@
+morto_pelo_player = 0;
